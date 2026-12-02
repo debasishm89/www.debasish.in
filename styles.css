@@ -413,6 +413,70 @@ section {
     line-height: 1.7;
 }
 
+/* Role progression (promotions within a company) */
+.role-progression {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.role-entry {
+    padding: 15px 18px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.role-promoted {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(96, 165, 250, 0.08));
+    border: 1px solid rgba(37, 99, 235, 0.35);
+}
+
+.role-initial {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.role-header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.role-header h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0;
+}
+
+.promotion-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, var(--secondary-blue), var(--accent-blue));
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 3px 10px;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+.promotion-badge i {
+    font-size: 0.7rem;
+}
+
+.role-connector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 0;
+    color: var(--secondary-blue);
+    font-size: 1rem;
+    opacity: 0.6;
+}
+
 .experience-summary {
     text-align: center;
     background: var(--card-bg);
